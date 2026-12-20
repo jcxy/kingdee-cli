@@ -17,9 +17,6 @@ stdout 永远是**单行 JSON**（`{ok, command, data, error}`），诊断信息
 要求 Node.js ≥ 18.14。
 
 ```bash
-# 私有 npm 仓库（首次需在项目根或用户目录配置 .npmrc）
-# @cvtoolman:registry=https://npm.example.com/repository/npm-hosted/
-# //npm.example.com/repository/npm-hosted/:_authToken=<TOKEN>
 npm i -g @cvtoolman/kingdee-cli
 kd --help
 ```
